@@ -1,0 +1,26 @@
+name: Refresh school profile
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [profile.py, .github/workflows/profile.yml]
+  schedule:
+    - cron: '7,37 * * * *'
+    - cron: '0 0 1 1 *'
+permissions:
+  contents: write
+concurrency: school-profile
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 profile.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add celebration.svg
+          git diff --cached --quiet || git commit -m "Refresh Accra profile banner"
+          git push origin HEAD:main

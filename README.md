@@ -1,5 +1,8 @@
+![Joel Asiedu · Accra, Ghana](celebration.svg)
 
-<!# Hi, I'm Joel Asiedu 👋
+![Profile views](https://komarev.com/ghpvc/?username=joasiedu011&label=Profile%20views&color=6743ba)
+
+!# Hi, I'm Joel Asiedu 👋
 
 🎓 Information Technology Student | University of Ghana 🇬🇭
 
@@ -31,5 +34,4 @@ laboratory exercises, and collaborative assignments.
 - Strengthen my programming and problem-solving skills.
 - Develop practical and innovative software solutions.
 - Improve teamwork and collaborative development skills.
-- Apply theoretical knowledge to real-world projects.--
-**joasiedu011/joasiedu011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Apply theoretical knowledge to real-world projects.
