@@ -6,10 +6,10 @@
 ## About Me
 
 I am an Information Technology student passionate about software
-development, problem-solving and emerging technologies.
+development, problem-solving, and emerging technologies.
 
 This GitHub profile showcases my academic projects, coursework,
-laboratory exercises and collaborative assignments.
+laboratory exercises, and collaborative assignments.
 
 ## 🛠️ Technical Skills
 
